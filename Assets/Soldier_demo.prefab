@@ -121,7 +121,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovimientoEnemigo
   velocidad: 3
-  distanciaRodeo: 10
+  distanciaRodeo: 5
   tiempoRetroceso: 0.2
   fuerzaRetroceso: 3
 --- !u!54 &4577378893764064953
@@ -177,6 +177,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 189f3f66b6e56ab4e933a4bc003b444b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VidaEnemigo
+  vidaMaxima: 10
   vidaActual: 10
 --- !u!65 &4676015845208219786
 BoxCollider:
